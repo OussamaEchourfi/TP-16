@@ -43,23 +43,6 @@ src/
 - **Node.js** (version 16 ou supérieure) et **npm**
 - Optionnel : un serveur GraphQL actif sur `http://localhost:8082/graphql` (ou configuré via `REACT_APP_GRAPHQL_URI`)
 
-## Installation et exécution
-
-1. Se placer dans le dossier du projet :
-   ```powershell
-   cd D:\DGSI\JEE\CR2\TP16_LAB16\TP16
-   ```
-
-2. Installer les dépendances :
-   ```powershell
-   npm install
-   ```
-   *(En cas de conflit de peer dependencies, utilisez `npm install --legacy-peer-deps`.)*
-
-3. Lancer l'application en mode développement :
-   ```powershell
-   npm start
-   ```
 
 4. Ouvrir [http://localhost:3000](http://localhost:3000) dans votre navigateur.
 
